@@ -45,4 +45,4 @@ Pedro: 34 horas - Horario estándar
 
 ## Sustentación
 
-Video en YouTube: _(enlace pendiente)_
+Video en YouTube: https://youtu.be/sEZlDfwtk8g
